@@ -24,9 +24,11 @@ article{padding:16px 0 32px}article+article{border-top:2px solid #e9daca}small{c
 <h2>What stays on your device</h2>
 <p>Your paintings, progress, favorites, achievements, hint balance and preferences are saved locally. We do not upload your save files or sync your game progress online. If you save a picture to Photos or share it, you choose the destination. Copies outside CozyColor follow the settings and policies of the services you choose.</p>
 <p>Your system backup may include app files. A restored profile may be kept separate until we verify the same Apple-linked game account. Only eligible artwork and favorites can be recovered this way. Guest files and unverified profiles may be inaccessible after a device change. Signing in does not guarantee recovery.</p>
-<h2>Optional reports in local test build 42</h2>
-<p>Only if you enable <strong>Mine → Settings → Share test statistics</strong>, we use Supabase to link app opens and four geometric test pictures’ views, opens, starts, completions and favorite changes to your game account. We use random event identifiers, picture IDs and versions, and server receipt times to count activity, returns and popular test pictures. We do not send brush strokes, images or other picture IDs for these reports. These reports are not used for advertising.</p>
-<p>Activity events expire after 30 days and a cleanup runs every 15 minutes. We keep your permission while enabled. Turn the switch off to stop collection on this device. Stay connected or retry after reconnecting to delete permission and events from the active database for this account. Deleting the game account also removes them. This does not remove your local paintings.</p>
+<h2>Optional usage statistics</h2>
+<p>Reporting is off by default on each device. If you enable <strong>Mine → Settings → Share usage statistics</strong>, Supabase links app opens and published artwork views, opens, starts, completions and favorite changes to your game account. We use random event and permission IDs, artwork IDs and versions and server receipt times to measure activity, returns and popular artwork. No strokes, images, private artwork IDs, advertising or personalized recommendations are involved. Local build 42 limits artwork events to four geometric pictures under Share test statistics.</p>
+<p>Events expire after 30 days. Cleanup runs every 15 minutes. We retain permission while enabled. Switching off stops local collection immediately. Stay online or retry when connected. Once confirmed, the server removes this account’s permission and events from the active database and rejects old reports. Other devices clear pending reports on reconnect. Account deletion also removes reports. Opting out keeps your local paintings. <a href="support/">Get help</a></p>
+
+
 <h2>Accounts and security</h2>
 <p>When you connect, the app can create an online guest account. We use a random installation identifier, game and authentication IDs, session credentials and sign-in records to operate your account, protect access and process deletion. If you choose Sign in with Apple, we request your email address. Apple may provide a relay address. We use your Apple sign-in identifier and any email provided for account access. We never ask for your Apple password.</p>
 <p>Our providers process IP addresses, approximate network location, device and app information, request paths, times, account activity and error or response details to serve artwork, maintain sessions, diagnose problems and prevent abuse. We do not request GPS access. We keep account records while the account exists and session information for authentication and security. Signing out or uninstalling the app does not delete the online account.</p>
@@ -46,9 +48,9 @@ article{padding:16px 0 32px}article+article{border-top:2px solid #e9daca}small{c
 <h2>保存在设备上的资料</h2>
 <p>作品、填色进度、收藏、成就、提示余额和偏好保存在本机。我们不上传存档或在线同步填色进度。保存到系统相册或分享时，由你选择去向。应用外副本由你所选服务的设置和政策管理。</p>
 <p>系统备份可能包含应用文件。还原后，旧档可能被隔离，直到我们确认你登录的是原 Apple 账号所关联的游戏账号。通过这种方式只能恢复可核实归属的作品和收藏。换机后，游客存档及无法确认归属的资料可能无法使用。登录不保证找回存档。</p>
-<h2>本机测试版 42 的可选统计</h2>
-<p>仅在你开启 <strong>Mine → Settings → Share test statistics</strong> 后，我们才通过 Supabase 将应用启动及四幅几何测试图的浏览、打开、开画、完成、收藏和取消收藏事件与你的游戏账号关联。我们使用随机事件编号、画作编号和版本、服务器收到时间统计活跃、回访和热门测试图。报表不上传笔触、图片或其他画作编号，也不用于广告。</p>
-<p>事件在 30 天后到期，每 15 分钟执行一次清理。开启期间保留授权记录。关闭开关后本机停止收集，请保持联网或重新连接后重试，以删除在线数据库中本账号的授权和事件。删除游戏账号也会清除这些数据。关闭统计不会删除本机作品。</p>
+<h2>自愿使用统计</h2>
+<p>每台设备默认关闭统计。仅在你开启 <strong>Mine → Settings → Share usage statistics</strong> 后，Supabase 才会将应用启动及已发布画作的浏览、打开、开画、完成、收藏和取消收藏事件与你的游戏账号关联。我们使用随机事件及授权编号、画作编号和版本、服务器接收时间统计活跃、回访和热门画作。不上传笔触、图片或私有画作编号，不用于广告或个性化推荐。本机 42 号包的 Share test statistics 仅统计四幅几何图的画作事件。</p>
+<p>事件在 30 天后到期，每 15 分钟清理一次。开启期间保留授权。关闭后本机立即停止收集，请保持联网或重连后重试。服务器确认后会从在线数据库清除本账号的授权和事件，拒收旧授权下的报告。其他设备重连后清除待发记录。删号也会清除统计。关闭统计会保留本机作品。<a href="support/#zh">获取帮助</a></p>
 <h2>账号与安全</h2>
 <p>联网时，应用可能自动创建在线游客账号。我们使用随机安装标识、游戏和登录账号标识、会话凭据及登录记录管理账号、保护访问安全和处理删除申请。选择通过 Apple 登录时，我们会请求邮箱地址，Apple 可能提供转发地址。我们使用 Apple 登录标识及收到的邮箱处理账号登录。我们不会索要 Apple 密码。</p>
 <p>服务商会处理网络地址、根据网络推断的大致位置、设备和应用信息、请求路径、时间、账号活动、错误或响应信息，用于提供画作、保持登录、排查故障和防止滥用。我们不请求 GPS 定位权限。账号存在期间保留账号记录，登录会话信息用于身份验证与安全。退出登录或卸载应用不会删除在线账号。</p>
